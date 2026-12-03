@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Lê Việt Hoàng
 
-<!--
-**lvh502/lvh502** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Final-year student at **Banking Academy of Vietnam**, double major in **Banking** and **Management Information Systems**.
+I am interested in **data analysis in banking and finance**.
 
-Here are some ideas to get you started:
+### Skills
+- **Data:** SQL (SQL Server, SQLite), data cleaning, data mapping, ETL (SSIS), DIM/FACT design
+- **Tools:** Excel (Pivot Table, XLOOKUP), Python (Pandas – basic), n8n, Google Sheets
+- **Business:** credit, risk management, digital banking
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Projects
+- **[AI Credit Scoring + Automation](https://github.com/huymonsterhuman-eng/AI-credit-score-RPA-_-nh-m-3)** (team project)
+  My part: data cleaning, SQLite history database, system architecture.
+- **Sales Data Warehouse – New Viet Dairy** (team project): DIM/FACT model, ETL with SSIS.
+
+### Contact
+Email: leviethoang502@gmail.com
